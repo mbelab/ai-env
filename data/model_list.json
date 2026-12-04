@@ -1,0 +1,141 @@
+{
+    "meta": {
+        "info": "AI environment model list.",
+        "author": "mbelab",
+        "date": "22.09.2026"
+    },
+    "models": {
+        "apertus-8b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Apertus-8B-Instruct-2509-GGUF/resolve/main",
+            "model_file": "Apertus-8B-Instruct-2509-Q6_K.gguf",
+            "mmproj_file": "",
+            "tags": ["dense"]
+        },
+        "gemma-4-E2B-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/main",
+            "model_file": "gemma-4-E2B-it-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision", "audio"]
+        },
+        "gemma-4-E4B-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main",
+            "model_file": "gemma-4-E4B-it-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision", "audio"]
+        },
+        "gemma-4-12b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF/resolve/main",
+            "model_file": "gemma-4-12b-it-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision", "audio"]
+        },
+        "gemma-4-26b-A4B-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main",
+            "model_file": "gemma-4-26B-A4B-it-UD-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["moe", "reasoning", "vision"]
+        },
+        "gemma-4-31b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/resolve/main",
+            "model_file": "gemma-4-31B-it-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision"]
+        },
+        "gpt-oss-20b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF/resolve/main",
+            "model_file": "gpt-oss-20b-Q6_K.gguf",
+            "mmproj_file": "",
+            "tags": ["moe", "reasoning"]
+        },
+        "lfm3-1.7b-Q6_K": {
+            "base_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/main/",
+            "model_file": "LFM3-1.7B-Q6_K.gguf",
+            "mmproj_file": "",
+            "tags": ["dense", "reasoning"]
+        },
+        "lfm3-vl-2b-Q6_K": {
+            "base_url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/resolve/main",
+            "model_file": "LFM3-VL-2B-Q6_K.gguf",
+            "mmproj_file": "mmproj-LFM3-VL-2B-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision"]
+        },
+        "ministral-3-3b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Ministral-3-3B-Instruct-2512-GGUF/resolve/main",
+            "model_file": "Ministral-3-3B-Instruct-2512-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "vision"]
+        },
+        "ministral-3-8b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Ministral-3-8B-Instruct-2512-GGUF/resolve/main",
+            "model_file": "Ministral-3-8B-Instruct-2512-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "vision"]
+        },
+        "ministral-3-14b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Ministral-3-14B-Instruct-2512-GGUF/resolve/main",
+            "model_file": "Ministral-3-14B-Instruct-2512-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "vision"]
+        },
+        "ministral-3-3b-reasoning-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Ministral-3-3B-Reasoning-2512-GGUF/resolve/main",
+            "model_file": "Ministral-3-3B-Reasoning-2512-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision"]
+        },
+        "ministral-3-8b-reasoning-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Ministral-3-8B-Reasoning-2512-GGUF/resolve/main",
+            "model_file": "Ministral-3-8B-Reasoning-2512-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision"]
+        },
+        "ministral-3-14b-reasoning-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Ministral-3-14B-Reasoning-2512-GGUF/resolve/main",
+            "model_file": "Ministral-3-14B-Reasoning-2512-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision"]
+        },
+        "nvidia-nemotron-3.5-bolt-E4B-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/resolve/main",
+            "model_file": "NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q6_K_XL.gguf",
+            "mmproj_file": "",
+            "tags": ["dense", "reasoning"]
+        },
+        "nvidia-nemotron-3.5-lightning-30b-A3B-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/resolve/main",
+            "model_file": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q6_K_XL.gguf",
+            "mmproj_file": "",
+            "tags": ["moe", "reasoning"]
+        },
+        "qwen3.6-27b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF/resolve/main",
+            "model_file": "Qwen3.6-27B-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "reasoning", "vision"]
+        },
+        "qwen3.6-35b-A3B-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/resolve/main",
+            "model_file": "Qwen3.6-35B-A3B-UD-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["moe", "reasoning", "vision"]
+        },
+        "qwen3.6-27b-mtp-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Qwen3.6-27B-MTP-GGUF/resolve/main",
+            "model_file": "Qwen3.6-27B-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "mtp", "reasoning", "vision"]
+        },
+        "qwen3.6-35b-A3B-mtp-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF/resolve/main",
+            "model_file": "Qwen3.6-35B-A3B-UD-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["moe", "mtp", "reasoning", "vision"]
+        },
+        "qwen3.8-27b-Q6_K": {
+            "base_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/main",
+            "model_file": "Qwen3.8-27B-Q6_K.gguf",
+            "mmproj_file": "mmproj-BF16.gguf",
+            "tags": ["dense", "mtp", "reasoning", "vision"]
+        }
+    }
+}
