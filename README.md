@@ -119,4 +119,6 @@ Workspace of AI environment.
 
 ### llama.cpp
 
+Git submodule `llama.cpp`.
+
 See [README](./llama.cpp/README.md).
