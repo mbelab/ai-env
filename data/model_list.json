@@ -47,6 +47,12 @@
             "mmproj_file": "",
             "tags": ["moe", "reasoning"]
         },
+        "inkling-2-mini-26b-Q6_K": {
+            "base_url": "https://huggingface.co/bartowski/Inkling-2-Mini-GGUF/resolve/main",
+            "model_file": "Inkling-2-Mini-Q6_K.gguf",
+            "mmproj_file": "mmproj-Inkling-2-Mini-bf16.gguf",
+            "tags": ["moe", "reasoning", "vision"]
+        },
         "lfm3-1.7b-Q6_K": {
             "base_url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/main/",
             "model_file": "LFM3-1.7B-Q6_K.gguf",
