@@ -1,1 +1,22 @@
 # gitignore file
+
+# local envrc file
+.envrc_local
+
+# python and virtual environment directories (also in subdirectories)
+__pycache__/
+.venv/
+
+# local model list file
+data/model_list_local.json
+
+# content of data/models directory (except .gitkeep)
+data/models/*
+!data/models/.gitkeep
+
+# content of work directory (except .gitkeep)
+work/*
+!work/.gitkeep
+
+# downloaded executables in bin
+bin/opencode.AppImage
