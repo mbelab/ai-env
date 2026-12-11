@@ -2,7 +2,7 @@
     "meta": {
         "info": "AI environment model list.",
         "author": "mbelab",
-        "date": "22.09.2026"
+        "date": "11.12.2026"
     },
     "models": {
         "apertus-8b-Q6_K": {
@@ -142,6 +142,12 @@
             "model_file": "Qwen3.8-27B-Q6_K.gguf",
             "mmproj_file": "mmproj-BF16.gguf",
             "tags": ["dense", "mtp", "reasoning", "vision"]
+        },
+        "qwen4-35b-A3B-Q6_K": {
+            "base_url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF/resolve/main",
+            "model_file": "Qwen4-35B-A3B-Q6_K.gguf",
+            "mmproj_file": "mmproj-Qwen4-35B-A3B-bf16.gguf",
+            "tags": ["moe", "mtp", "reasoning", "vision"]
         }
     }
 }
